@@ -1,0 +1,17 @@
+{
+    "name": "student/lab14-forms",
+    "autoload": {
+        "psr-4": {
+            "Student\\Lab14Forms\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Anhelina",
+            "email": "angelinafalat@gmail.com"
+        }
+    ],
+    "require": {
+        "respect/validation": "^2.2"
+    }
+}
